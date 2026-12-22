@@ -1,0 +1,66 @@
+<!-- Form pendaftaran dua langkah. Pilihan paket diambil dari database melalui API. -->
+<section style="padding-top:48px;">
+  <div class="container" style="max-width:680px;">
+    <div class="section-head">
+      <p class="eyebrow">PENDAFTARAN PEMASANGAN</p>
+      <h2>Ajukan pemasangan internet Connectin</h2>
+      <p>Pilih paket terlebih dahulu, kemudian lengkapi data diri dan alamat pemasangan.</p>
+    </div>
+    <div class="stepper-head">
+      <div class="step-dot current" data-step-dot="1"><span class="circle">1</span> Pilih Paket</div>
+      <div class="step-line"></div>
+      <div class="step-dot" data-step-dot="2"><span class="circle">2</span> Data Diri</div>
+    </div>
+    <div class="alert alert-success" id="formSuccess">Pengajuan berhasil dikirim. Tim Connectin akan menghubungi Anda.</div>
+    <div class="alert alert-error" id="formFailed">Pengajuan gagal dikirim. Periksa kembali isian Anda.</div>
+    <form id="formDaftar" novalidate>
+      <div class="step-panel active" data-step="1">
+        <div class="pick-pkg-list" id="pickPkgList">
+          <p class="loading">Memuat pilihan paket...</p>
+        </div>
+        <div class="field error-msg" id="paketErrorMsg" style="display:none;">Pilih salah satu paket untuk melanjutkan.</div>
+        <div class="field" id="fPromo">
+          <label for="inpPromo">Promo (opsional)</label>
+          <select id="inpPromo" name="id_promo" disabled>
+            <option value="">Pilih paket terlebih dahulu</option>
+          </select>
+          <p class="hint" id="promoHint">Promo yang tersedia menyesuaikan paket yang dipilih.</p>
+        </div>
+        <input type="hidden" id="inpPaket" name="id_paket" value="">
+        <button type="button" class="btn btn-primary" id="btnNextStep">Lanjut ke Data Diri →</button>
+      </div>
+      <div class="step-panel" data-step="2">
+        <div class="field-row">
+          <div class="field" id="fNama">
+            <label for="inpNama">Nama Lengkap</label>
+            <input type="text" id="inpNama" name="nama_pelanggan" maxlength="100" placeholder="Nama sesuai KTP">
+            <div class="error-msg">Nama wajib diisi, minimal 3 karakter.</div>
+          </div>
+          <div class="field" id="fHp">
+            <label for="inpHp">Nomor HP</label>
+            <input type="tel" id="inpHp" name="no_hp" maxlength="20" placeholder="08xxxxxxxxxx">
+            <div class="error-msg">Gunakan nomor HP Indonesia yang valid.</div>
+          </div>
+        </div>
+        <div class="field" id="fEmail">
+          <label for="inpEmail">Email</label>
+          <input type="email" id="inpEmail" name="email" maxlength="100" placeholder="nama@email.com">
+          <div class="error-msg">Masukkan alamat email yang valid.</div>
+        </div>
+        <div class="field" id="fAlamat">
+          <label for="inpAlamat">Alamat Pemasangan</label>
+          <textarea id="inpAlamat" name="alamat_pemasangan" rows="3" placeholder="Jalan, nomor rumah, kelurahan, kecamatan, kota"></textarea>
+          <div class="error-msg">Alamat pemasangan wajib diisi, minimal 10 karakter.</div>
+        </div>
+        <div class="field">
+          <label for="inpCatatan">Catatan Tambahan (opsional)</label>
+          <textarea id="inpCatatan" name="catatan" rows="2" placeholder="Contoh: waktu survei yang diinginkan"></textarea>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline" id="btnPrevStep" style="color:var(--ink);border-color:var(--line-dark);">← Kembali</button>
+          <button type="submit" class="btn btn-primary" id="btnSubmitDaftar">Kirim Pengajuan</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>

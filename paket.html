@@ -1,0 +1,46 @@
+<!-- Halaman paket internet. Data paket dimuat dari database melalui api/paket.php. -->
+<section style="padding-top:48px;">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">PAKET INTERNET</p>
+      <h2>Pilih paket internet sesuai kebutuhan Anda</h2>
+      <p>Bandingkan kecepatan, fasilitas, dan harga paket Connectin yang tersedia.</p>
+    </div>
+    <div class="pkg-list" id="pkgCards">
+      <p class="loading">Memuat paket internet...</p>
+    </div>
+    <div class="alert alert-error" id="pkgLoadError" style="display:none;">Paket internet gagal dimuat. Silakan muat ulang halaman.</div>
+  </div>
+</section>
+<section style="background:#fff;border-top:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">SIMULASI</p>
+      <h2>Bingung pilih paket mana? Coba kalkulator ini</h2>
+    </div>
+    <div class="sim-box">
+      <div>
+        <div class="field">
+          <label for="simDevices">Jumlah perangkat yang terhubung</label>
+          <input type="number" id="simDevices" min="1" max="30" value="3">
+          <p class="hint">Hitung HP, laptop, dan smart TV yang biasanya terhubung bersamaan.</p>
+        </div>
+        <div class="field">
+          <label for="simUsage">Kebutuhan utama</label>
+          <select id="simUsage">
+            <option value="ringan">Browsing &amp; media sosial</option>
+            <option value="kerja" selected>Kerja / belajar dari rumah</option>
+            <option value="streaming">Streaming film &amp; musik</option>
+            <option value="gaming">Gaming online</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-primary" id="btnSimulasi">Hitung Rekomendasi</button>
+      </div>
+      <div class="sim-result" id="simResult">
+        <span class="label">REKOMENDASI UNTUK ANDA</span>
+        <div class="pkg-name" id="simPkgName">—</div>
+        <p class="reason" id="simReason">Isi jumlah perangkat dan kebutuhan utama, lalu klik "Hitung Rekomendasi".</p>
+      </div>
+    </div>
+  </div>
+</section>

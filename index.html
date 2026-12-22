@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connectin — Layanan Internet Rumah &amp; Bisnis</title>
+<meta name="description" content="Connectin menyediakan paket internet rumah dengan kecepatan stabil, pengecekan wilayah, dan pengajuan pemasangan online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/brand-refresh.css">
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a href="#/beranda" class="brand" data-route="beranda">
+      <img class="brand-logo" src="images/logo-connectin.svg" alt="ConnectIn — Layanan Internet Terpercaya">
+    </a>
+    <nav class="side-nav" id="sideNav">
+      <a href="#/beranda" data-route="beranda" class="active">Beranda</a>
+      <a href="#tentang" data-section="tentang">Tentang Kami</a>
+      <a href="#/paket" data-route="paket">Paket Internet</a>
+      <a href="#promo" data-section="promo">Promo</a>
+      <a href="#wilayah" data-section="wilayah">Cek Wilayah</a>
+      <a href="#kontak" data-section="kontak">Kontak</a>
+      <a href="admin/login.php">Login Admin</a>
+    </nav>
+    <div class="sidebar-cta">
+      <a href="#/daftar" class="btn btn-primary btn-block" data-route="daftar">Ajukan Pemasangan</a>
+    </div>
+    <p class="sidebar-foot">© 2026 Connectin</p>
+  </aside>
+  <div class="page-wrap">
+    <div class="topbar-mobile">
+      <a href="#/beranda" class="brand" data-route="beranda">
+        <img class="brand-logo" src="images/logo-connectin-dark.svg" alt="ConnectIn — Layanan Internet Terpercaya">
+      </a>
+      <button class="drawer-toggle" id="drawerToggle" aria-label="Buka menu">☰</button>
+    </div>
+    <main id="main-content">
+
+      <!-- KONTEN BERANDA -->
+      <section class="hero-panel">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-media">
+              <img src="images/hero-illustration.svg" alt="Ilustrasi rumah yang terhubung ke internet Connectin lewat sinyal WiFi" width="440" height="360">
+            </div>
+            <div>
+              <p class="eyebrow">Layanan Internet Rumah &amp; Bisnis</p>
+              <h1>Internet untuk kebutuhan Anda.</h1>
+              <p class="lead">Connectin menghadirkan koneksi stabil dengan proses pemasangan yang bisa diajukan langsung dari website, tanpa harus datang ke kantor.</p>
+              <div class="hero-cta">
+                <a href="#/daftar" class="btn btn-dark" data-route="daftar">Ajukan Pemasangan</a>
+                <a href="#/paket" class="btn btn-outline" data-route="paket" style="color:var(--ink);border-color:var(--line-dark);">Lihat Paket Internet</a>
+              </div>
+              <div class="stat-chips">
+                <span>Pilihan paket internet</span>
+                <span>Kecepatan sesuai kebutuhan</span>
+                <span>Pengajuan online</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="tentang">
+        <div class="container">
+          <div class="about-grid">
+            <div>
+              <p class="eyebrow">TENTANG KAMI</p>
+              <h2>Connectin, teman koneksi rumah Anda</h2>
+              <p>Connectin adalah layanan internet rumah yang berfokus pada kemudahan: informasi paket yang jelas, pengecekan wilayah sebelum mendaftar, dan pengajuan pemasangan yang bisa diisi kapan saja lewat website ini.</p>
+              <div class="about-stats">
+                <div class="stat"><b>Online</b><span>Informasi paket internet</span></div>
+                <div class="stat"><b>100%</b><span>Pengajuan online</span></div>
+              </div>
+            </div>
+            <img src="images/paket-illustration.svg" alt="Ilustrasi perangkat router internet Connectin" width="440" height="260" style="border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;">
+          </div>
+        </div>
+      </section>
+      <section id="keunggulan" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">KENAPA CONNECTIN</p>
+            <h2>Tiga hal yang kami jaga di setiap paket</h2>
+          </div>
+          <div class="feature-rows">
+            <div class="feature-row">
+              <span class="idx">01</span>
+              <div>
+                <h3>Internet Cepat</h3>
+                <p>Kecepatan internet disesuaikan dengan kebutuhan harian Anda.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="idx">02</span>
+              <div>
+                <h3>Koneksi Stabil</h3>
+                <p>Dipantau agar tetap andal untuk kerja, belajar, dan hiburan di rumah tanpa putus-putus.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="idx">03</span>
+              <div>
+                <h3>Harga Terjangkau</h3>
+                <p>Paket disusun bertingkat sehingga Anda dapat memilih layanan sesuai kebutuhan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- TABEL PERBANDINGAN PAKET DINAMIS -->
+      <section id="paket-preview">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">PAKET INTERNET</p>
+            <h2>Bandingkan paket dalam satu tabel</h2>
+            <p>Informasi paket diperbarui berdasarkan data paket yang tersedia.</p>
+          </div>
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead>
+                <tr>
+                  <th>Nama Paket</th>
+                  <th>Kecepatan</th>
+                  <th>Harga / bulan</th>
+                  <th>Deskripsi</th>
+                </tr>
+              </thead>
+              <tbody id="homePackageCompare">
+                <tr>
+                  <td colspan="4">Memuat data paket...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="margin-top:24px;">
+            <a href="#/paket" class="btn btn-dark" data-route="paket">Cek rekomendasi paket untuk Anda →</a>
+          </div>
+        </div>
+      </section>
+      <section id="promo" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">PROMO</p>
+            <h2>Promo yang sedang berjalan</h2>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h3>Diskon Pasang Baru</h3>
+              <p>Potongan biaya instalasi untuk pelanggan yang mendaftar paket Standard ke atas bulan ini.</p>
+            </div>
+            <div class="card">
+              <h3>Gratis 1 Bulan</h3>
+              <p>Berlangganan 12 bulan paket Premium, bulan pertama gratis.</p>
+            </div>
+            <div class="card">
+              <h3>Bundling Router</h3>
+              <p>Dapatkan router WiFi tambahan untuk paket Standard dan Premium selama promo berlangsung.</p>
+            </div>
+          </div>
+          <p style="margin-top:20px;font-size:.88rem;">Promo berlaku mengikuti paket yang dipilih saat pengajuan pemasangan.</p>
+        </div>
+      </section>
+      <section id="wilayah">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">CEK WILAYAH</p>
+            <h2>Apakah Connectin sudah tersedia di lokasi Anda?</h2>
+          </div>
+          <div class="region-check" style="max-width:640px;">
+            <div class="field" style="margin-bottom:0;">
+              <label for="regionInput">Kota / Kabupaten</label>
+              <input type="text" id="regionInput" placeholder="contoh: Surabaya">
+            </div>
+            <button class="btn btn-dark" id="btnCekWilayah" type="button">Cek Wilayah</button>
+          </div>
+          <div class="region-result" id="regionResult"></div>
+          <p class="hint" style="margin-top:14px;">Data wilayah di halaman ini contoh sederhana untuk simulasi tampilan.</p>
+        </div>
+      </section>
+      <section id="kontak" style="background:#fff;border-top:1px solid var(--line);">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">KONTAK</p>
+            <h2>Butuh bantuan sebelum mendaftar?</h2>
+          </div>
+          <div class="feature-rows" style="max-width:560px;">
+            <div class="feature-row" style="grid-template-columns:120px 1fr;">
+              <span class="idx" style="font-size:1rem;">Telepon</span>
+              <p style="margin:0;">021-5550-1234</p>
+            </div>
+            <div class="feature-row" style="grid-template-columns:120px 1fr;">
+              <span class="idx" style="font-size:1rem;">Email</span>
+              <p style="margin:0;">halo@connectin.id</p>
+            </div>
+            <div class="feature-row" style="grid-template-columns:120px 1fr;">
+              <span class="idx" style="font-size:1rem;">Alamat</span>
+              <p style="margin:0;">Jl. Ketintang No. 1, Surabaya</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="foot-top">
+          <div class="brand">
+            <span class="brand-mark" style="background:var(--ink);width:30px;height:30px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                <path d="M3 9C8 4 16 4 21 9" stroke="#1FB6A6" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="17" r="1.8" fill="#1FB6A6"/>
+              </svg>
+            </span>
+            Connectin
+          </div>
+          <nav class="foot-nav">
+            <a href="#/beranda" data-route="beranda">Beranda</a>
+            <a href="#/paket" data-route="paket">Paket Internet</a>
+            <a href="#/daftar" data-route="daftar">Daftar</a>
+            <a href="#kontak" data-section="kontak">Kontak</a>
+          </nav>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 Connectin</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

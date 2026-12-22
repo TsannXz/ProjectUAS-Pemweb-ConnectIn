@@ -1,0 +1,217 @@
+:root{
+  --bg:#F7F9FB; --ink:#0B1C2C; --muted:#57697A;
+  --accent:#1FB6A6; --accent-dark:#158C7F; --line:#D8E1E8;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;font-family:'Plus Jakarta Sans','Segoe UI',sans-serif;
+  background:var(--bg);color:var(--ink);
+}
+.login-wrap{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+}
+.login-box{
+  width:100%;max-width:380px;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:36px 32px;
+}
+.login-box h1{font-size:1.3rem;margin:0 0 4px;}
+.login-box p{color:var(--muted);font-size:.9rem;margin:0 0 24px;}
+.field{margin-bottom:16px;}
+.field label{display:block;font-weight:600;font-size:.85rem;margin-bottom:6px;}
+.field input{
+  width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:8px;font-size:.95rem;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 20px;border-radius:999px;font-weight:600;border:none;cursor:pointer;
+  background:var(--ink);color:#fff;font-size:.92rem;width:100%;
+}
+.btn:hover{background:#15283B;}
+.alert-error{
+  background:#FBEAEA;color:#A32F2F;border:1px solid #F3C9C9;border-radius:8px;
+  padding:10px 14px;font-size:.85rem;margin-bottom:16px;
+}
+
+/* dashboard */
+.topbar{
+  background:#fff;border-bottom:1px solid var(--line);padding:16px 28px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.topbar strong{font-size:1.05rem;}
+.topbar a{color:var(--muted);font-size:.88rem;text-decoration:none;}
+.wrap{padding:28px;max-width:1100px;margin:0 auto;}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+th,td{padding:12px 14px;text-align:left;font-size:.88rem;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:#F0F4F6;font-weight:700;color:var(--muted);text-transform:uppercase;font-size:.72rem;letter-spacing:.03em;}
+tr:last-child td{border-bottom:none;}
+.badge{padding:4px 10px;border-radius:999px;font-size:.75rem;font-weight:600;}
+.badge-menunggu{background:#FFF1DE;color:#B4631B;}
+.badge-diproses{background:#E4F0FB;color:#1F5FA6;}
+.badge-selesai{background:#E4F6F2;color:#0E6B5C;}
+select.status-select{padding:6px 8px;border-radius:6px;border:1px solid var(--line);font-size:.82rem;}
+.empty{padding:40px;text-align:center;color:var(--muted);}
+
+/* ConnectIn Brand Refresh */
+:root{--bg:#F8FAFC;--ink:#0F172A;--muted:#64748B;--accent:#2563EB;--accent-dark:#1D4ED8;--line:#E2E8F0;}
+body{font-family:Inter,'Segoe UI',sans-serif;background:linear-gradient(135deg,#F8FAFC,#EFF6FF);color:#0F172A;}
+.login-box{max-width:420px;border:1px solid #E2E8F0;border-radius:22px;padding:38px;box-shadow:0 24px 70px rgba(15,23,42,.10);}
+.login-box:before{content:'ConnectIn';display:block;color:#2563EB;font-size:1.7rem;font-weight:800;letter-spacing:-.06em;margin-bottom:24px;}
+.login-box h1{font-size:1.55rem;letter-spacing:-.04em;}
+.field input{padding:13px 14px;border-radius:11px;border-color:#CBD5E1;}
+.btn{background:#2563EB;border-radius:11px;padding:13px 20px;} .btn:hover{background:#1D4ED8;}
+.topbar{background:#0F172A;color:#fff;border:0;padding:18px 30px;box-shadow:0 5px 20px rgba(15,23,42,.12);}
+.topbar a{color:#BFDBFE;background:rgba(255,255,255,.1);padding:9px 14px;border-radius:9px;}
+.wrap{max-width:1240px;padding:34px 28px;}
+table{border:1px solid #E2E8F0;border-radius:16px;box-shadow:0 12px 35px rgba(15,23,42,.05);}th{background:#EFF6FF;color:#1E40AF;}td{line-height:1.55;}
+select.status-select{border-radius:9px;padding:8px 10px;border-color:#CBD5E1;}
+
+/*
+|--------------------------------------------------------------------------
+| KOMPONEN DASHBOARD ADMIN CONNECTIN
+|--------------------------------------------------------------------------
+| Mengatur kartu statistik, form CRUD, tabel, notifikasi,
+| dan responsivitas dashboard admin.
+*/
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.stat-card,
+.admin-section {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .04);
+}
+
+.stat-card span {
+    display: block;
+    color: #64748B;
+    margin-bottom: 10px;
+}
+
+.stat-card strong {
+    font-size: 2rem;
+    color: #2563EB;
+}
+
+.admin-section {
+    margin-top: 28px;
+}
+
+.admin-section h2 {
+    margin-top: 0;
+    color: #0F172A;
+}
+
+.admin-form {
+    background: #F8FAFC;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.admin-form label {
+    display: block;
+    font-size: .88rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.admin-form input:not([type="checkbox"]),
+.admin-form textarea,
+.admin-form select {
+    display: block;
+    width: 100%;
+    padding: 11px 13px;
+    margin-top: 7px;
+    border: 1px solid #CBD5E1;
+    border-radius: 9px;
+    font: inherit;
+    background: #fff;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.check-label {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563EB;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.admin-btn:hover {
+    background: #1D4ED8;
+}
+
+.admin-btn.secondary {
+    background: #0F172A;
+}
+
+.danger-btn {
+    background: #DC2626;
+}
+
+.danger-btn:hover {
+    background: #B91C1C;
+}
+
+.inline-form {
+    display: inline-block;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.notice {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border-radius: 9px;
+}
+
+.notice.success {
+    background: #DCFCE7;
+    color: #166534;
+}
+
+.notice.danger {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+@media (max-width: 700px) {
+    .stats-grid,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wrap {
+        padding: 18px 12px;
+    }
+
+    .topbar {
+        padding: 15px;
+        gap: 10px;
+    }
+}

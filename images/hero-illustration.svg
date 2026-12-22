@@ -1,0 +1,22 @@
+<svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroImgTitle">
+  <title id="heroImgTitle">Ilustrasi rumah yang terhubung ke internet Connectin</title>
+
+  <!-- gelombang sinyal -->
+  <g stroke="#1FB6A6" stroke-width="3" fill="none">
+    <path d="M140 150 A90 90 0 0 1 300 150" opacity="0.9"/>
+    <path d="M110 150 A120 120 0 0 1 330 150" opacity="0.55"/>
+    <path d="M80 150 A150 150 0 0 1 360 150" opacity="0.3"/>
+  </g>
+
+  <!-- titik pemancar -->
+  <circle cx="220" cy="150" r="8" fill="#1FB6A6"/>
+
+  <!-- rumah -->
+  <path d="M90 230 L220 130 L350 230 V330 H90 Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="150" y="260" width="50" height="70" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="245" y="260" width="55" height="45" rx="2" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+
+  <!-- perangkat terhubung -->
+  <circle cx="150" cy="285" r="4" fill="#FF8A3D"/>
+  <circle cx="270" cy="282" r="4" fill="#FF8A3D"/>
+</svg>
