@@ -11,8 +11,6 @@
 
 **ConnectIn** merupakan website sistem layanan internet yang dikembangkan untuk memberikan kemudahan kepada calon pelanggan dalam memperoleh informasi mengenai layanan internet, memilih paket sesuai kebutuhan, serta melakukan pengajuan pemasangan internet secara online.
 
-Project ini merupakan pengembangan dari project Ujian Tengah Semester (UTS) mata kuliah Pemrograman Web. Pada pengembangan UAS, ConnectIn mendapatkan pembaruan identitas visual, penyempurnaan tampilan antarmuka, serta pengembangan fungsionalitas sistem.
-
 Selain menyediakan layanan informasi bagi pelanggan, ConnectIn juga memiliki halaman administrator yang digunakan untuk mengelola dan memantau pengajuan pemasangan internet.
 
 ### Tujuan Project
