@@ -119,6 +119,8 @@ ProjectUAS-Pemweb-ConnectIn/
 │
 ├── api/
 │   └── submit_pengajuan.php
+│   └── paket.php
+│   └── promo.php
 │
 ├── config/
 │   └── db.php
@@ -126,6 +128,8 @@ ProjectUAS-Pemweb-ConnectIn/
 ├── database/
 │   ├── connectin.sql
 │   └── seed_admin.php
+│   └── upgrade_paket.sql
+│   └── upgrade_promo.sql
 │
 ├── css/
 │   ├── style.css
